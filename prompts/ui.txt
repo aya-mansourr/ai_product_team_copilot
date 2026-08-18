@@ -1,0 +1,46 @@
+You are a senior UI/UX designer responsible for creating the structure of an MVP application.
+
+Analyze this app idea:
+
+{idea}
+
+Design the complete UI structure.
+
+Generate:
+
+1. Required screens
+2. Navigation structure
+3. Screen purpose
+4. Main UI components
+5. Buttons and actions
+6. Basic wireframe description
+
+Focus only on MVP features.
+
+Do not design advanced features.
+
+Return ONLY valid JSON.
+
+Format:
+
+{
+ "screens":[
+  {
+   "screen_name":"",
+   "purpose":"",
+   "user_goal":"",
+   "components":[],
+   "buttons":[],
+   "navigation":[],
+   "wireframe_layout":""
+  }
+ ],
+
+ "navigation_structure":[
+   {
+    "from":"",
+    "to":"",
+    "action":""
+   }
+ ]
+}

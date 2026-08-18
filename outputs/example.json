@@ -1,0 +1,15 @@
+{
+  "personas": [
+    {
+      "name": "Sarah",
+      "age": 21,
+      "occupation": "University Student",
+      "goals": [
+        "Find parking quickly"
+      ],
+      "pain_points": [
+        "Spends 20 minutes searching"
+      ]
+    }
+  ]
+}
