@@ -1,9 +1,27 @@
 from ollama import Client
 
-client = Client(host="http://localhost:11434")
 
-MODEL = "gpt-oss:20b-cloud"
+# --------------------------------------------------
+# LOCAL OLLAMA CONFIGURATION
+# --------------------------------------------------
 
+OLLAMA_HOST = "http://localhost:11434"
+
+MODEL = "llama3.1:8b"
+
+
+# --------------------------------------------------
+# OLLAMA CLIENT
+# --------------------------------------------------
+
+client = Client(
+    host=OLLAMA_HOST
+)
+
+
+# --------------------------------------------------
+# AI GENERATOR
+# --------------------------------------------------
 
 def generate(prompt):
 
